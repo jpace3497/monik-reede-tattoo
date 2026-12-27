@@ -523,6 +523,7 @@ input::file-selector-button{background:#171714;color:white;font:600 13px var(--s
 footer .frame{display:flex;align-items:center;gap:24px;padding-block:30px;font-size:15px;font-weight:650;color:var(--ink)}
 footer .text-link{margin-left:auto;font-size:12px}
 footer .brand img{width:52px;filter:brightness(0)}
+footer .cr{display:inline-block;margin-right:18px}footer .by{display:inline-block;padding:6px 0;color:inherit;font-weight:500;text-decoration:none}footer .by:hover{color:var(--bronze);text-decoration:underline}
 @media(max-width:1120px){
  .studio-info{grid-template-columns:1fr 1.55fr 1.05fr;font-size:15px}
  .studio-block{padding-inline:20px}
